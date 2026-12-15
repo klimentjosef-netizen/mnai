@@ -67,12 +67,13 @@
 
       <h2 id="s2">2. Jaké údaje zpracováváme</h2>
       <ul>
-        <li><b>Účet v&nbsp;portálu:</b> jméno, e-mail, název firmy a&nbsp;heslo. Heslo ukládáme jen v&nbsp;zašifrované podobě, kterou nelze zpětně přečíst.</li>
+        <li><b>Účet v&nbsp;portálu:</b> jméno, e-mail, název firmy a&nbsp;heslo. Heslo ukládáme jen jako otisk (hash), ze kterého nelze heslo zpětně získat.</li>
         <li><b>Podklady k&nbsp;ocenění:</b> účetní závěrky, čísla a&nbsp;komentáře, které nahrajete nebo nám pošlete. Jde hlavně o&nbsp;údaje o&nbsp;firmě, mohou ale obsahovat i&nbsp;osobní údaje, například jména společníků, jejich odměny nebo údaje podnikající fyzické osoby.</li>
         <li><b>Objednávky a&nbsp;platby:</b> fakturační údaje (jméno nebo firma, adresa, IČO) a&nbsp;informace o&nbsp;zaplacení. Číslo platební karty nevidíme, zpracovává ho platební brána Stripe.</li>
-        <li><b>Komunikace:</b> e-maily, telefonáty a&nbsp;zprávy, které si vyměníme.</li>
+        <li><b>Komunikace:</b> e-maily, telefonáty a&nbsp;zprávy, které si vyměníme, včetně dotazů do AI Poradce v&nbsp;portálu.</li>
         <li><b>Technické údaje:</b> IP adresa, typ prohlížeče a&nbsp;záznamy o&nbsp;přístupu na servery a&nbsp;o&nbsp;chybách aplikace.</li>
       </ul>
+      <p>Údaje třetích osob (společníků, jednatelů nebo zaměstnanců oceňované firmy) získáváme z&nbsp;podkladů od klienta a&nbsp;z&nbsp;veřejných rejstříků (obchodní rejstřík, sbírka listin, ARES).</p>
 
       <h2 id="s3">3. Proč údaje zpracováváme a&nbsp;na jakém základě</h2>
       <table class="dok-tab">
@@ -82,14 +83,18 @@
           <tr><td>Odpověď na váš dotaz a&nbsp;příprava nabídky</td><td>jednání o&nbsp;smlouvě na vaši žádost, čl.&nbsp;6 odst.&nbsp;1 písm.&nbsp;b)</td></tr>
           <tr><td>Vystavení faktur a&nbsp;vedení účetnictví</td><td>právní povinnost, čl.&nbsp;6 odst.&nbsp;1 písm.&nbsp;c)</td></tr>
           <tr><td>Zabezpečení webu a&nbsp;portálu, odstraňování chyb, ochrana našich nároků</td><td>oprávněný zájem, čl.&nbsp;6 odst.&nbsp;1 písm.&nbsp;f)</td></tr>
+          <tr><td>Údaje třetích osob v&nbsp;podkladech k&nbsp;ocenění</td><td>oprávněný zájem na zpracování ocenění, čl.&nbsp;6 odst.&nbsp;1 písm.&nbsp;f)</td></tr>
+          <tr><td>Načtení písem a&nbsp;ikon webu od externích poskytovatelů</td><td>oprávněný zájem na funkčním zobrazení webu, čl.&nbsp;6 odst.&nbsp;1 písm.&nbsp;f)</td></tr>
         </tbody>
       </table>
+      <p>Jméno, e-mail a&nbsp;heslo jsou nutné k&nbsp;založení účtu, bez nich portál používat nemůžete. Fakturační údaje jsou nutné k&nbsp;uzavření placené smlouvy a&nbsp;vyžaduje je zákon o&nbsp;účetnictví. Podklady k&nbsp;ocenění poskytujete dobrovolně, bez nich ale ocenění nelze zpracovat. Ostatní údaje poskytovat nemusíte.</p>
       <p>Údaje nepoužíváme k&nbsp;marketingu, neposíláme obchodní sdělení a&nbsp;nikomu je neprodáváme.</p>
 
       <h2 id="s4">4. Jak dlouho údaje uchováváme</h2>
       <ul>
         <li><b>Účet a&nbsp;online ocenění:</b> do zrušení účtu. Poté je smažeme, ze záloh zmizí nejpozději do 30&nbsp;dnů.</li>
         <li><b>Podklady a&nbsp;zprávy ze zakázek:</b> po dobu trvání smlouvy a&nbsp;pak 3&nbsp;roky kvůli případným reklamacím a&nbsp;nárokům. Na požádání je smažeme dřív, pokud je nepotřebujeme k&nbsp;obraně nároků.</li>
+        <li><b>Dotazy a&nbsp;nabídky, ze kterých nevznikla smlouva:</b> 1&nbsp;rok od poslední komunikace.</li>
         <li><b>Faktury a&nbsp;účetní záznamy:</b> po dobu, kterou stanoví zákon o&nbsp;účetnictví a&nbsp;daňové předpisy, nejdéle 10&nbsp;let.</li>
         <li><b>Technické záznamy:</b> jen po dobu nutnou pro zabezpečení a&nbsp;opravu chyb, zpravidla několik týdnů.</li>
       </ul>
@@ -103,23 +108,26 @@
           <tr><td>Railway</td><td>server, na kterém běží výpočty portálu</td></tr>
           <tr><td>Vercel</td><td>provoz webu mnai.cz</td></tr>
           <tr><td>Stripe</td><td>platby kartou za online ocenění</td></tr>
-          <tr><td>Anthropic</td><td>automatické čtení čísel z&nbsp;nahraných PDF závěrek (viz bod&nbsp;7)</td></tr>
+          <tr><td>Anthropic</td><td>čtení čísel z&nbsp;nahraných PDF závěrek a&nbsp;odpovědi AI Poradce v&nbsp;portálu (viz bod&nbsp;7)</td></tr>
           <tr><td>Sentry</td><td>hlášení chyb aplikace</td></tr>
           <tr><td>Seznam.cz</td><td>e-mailová schránka na doméně mnai.cz</td></tr>
           <tr><td>Google</td><td>písma webu, při načtení stránky se předá IP adresa</td></tr>
+          <tr><td>unpkg (CDN)</td><td>ikony webu, při načtení stránky se předá IP adresa</td></tr>
         </tbody>
       </table>
       <p>Fakturační údaje dále předáváme účetní službě, která pro nás vede účetnictví. Orgánům veřejné moci údaje poskytneme jen tehdy, když nám to ukládá zákon.</p>
+      <p>Stripe zpracovává platební údaje zčásti i&nbsp;jako samostatný správce, jeho zásady najdete na <a href="https://stripe.com/privacy" rel="noopener">stripe.com/privacy</a>.</p>
 
       <h2 id="s6">6. Předání mimo Evropskou unii</h2>
-      <p>Někteří poskytovatelé (Railway, Vercel, Stripe, Anthropic, Sentry a&nbsp;Google) sídlí v&nbsp;USA nebo tam mohou údaje zpracovávat. Předání se opírá o&nbsp;rozhodnutí Evropské komise o&nbsp;rámci ochrany údajů mezi EU a&nbsp;USA (Data Privacy Framework), pokud je poskytovatel certifikovaný, jinak o&nbsp;standardní smluvní doložky schválené Evropskou komisí.</p>
+      <p>Někteří poskytovatelé (Supabase, Railway, Vercel, Stripe, Anthropic, Sentry, Google a&nbsp;unpkg) sídlí v&nbsp;USA nebo tam mohou údaje zpracovávat. Předání se opírá o&nbsp;rozhodnutí Evropské komise o&nbsp;rámci ochrany údajů mezi EU a&nbsp;USA (Data Privacy Framework), pokud je poskytovatel certifikovaný, jinak o&nbsp;standardní smluvní doložky schválené Evropskou komisí. Jejich kopii vám na požádání pošleme.</p>
 
       <h2 id="s7">7. Umělá inteligence a&nbsp;automatizované zpracování</h2>
       <p>Když v&nbsp;portálu nahrajete závěrku v&nbsp;PDF, předáme ji jazykovému modelu společnosti Anthropic, který z&nbsp;ní přečte čísla. Podle smluvních podmínek Anthropic nepoužívá data předaná přes rozhraní API k&nbsp;trénování svých modelů. Přečtená čísla vidíte a&nbsp;můžete je opravit.</p>
+      <p>AI Poradce v&nbsp;portálu odpovídá pomocí modelu Anthropic. Text vašeho dotazu a&nbsp;souvislosti z&nbsp;aktuální stránky se předají Anthropic. Do chatu prosím nevkládejte citlivé osobní údaje.</p>
       <p>Hodnotu firmy počítá portál podle pevně daných pravidel. Nečiníme žádná rozhodnutí, která by pro vás měla právní účinky nebo se vás podobně významně dotýkala a&nbsp;byla založená výhradně na automatizovaném zpracování.</p>
 
       <h2 id="s8">8. Cookies a&nbsp;úložiště v&nbsp;prohlížeči</h2>
-      <p>Web nepoužívá analytické ani reklamní cookies. Portál ukládá do vašeho prohlížeče jen přihlašovací údaje relace, bez kterých by přihlášení nefungovalo. K&nbsp;tomu souhlas nepotřebujeme, proto na webu nemáme cookie lištu.</p>
+      <p>Web nepoužívá analytické ani reklamní cookies. Portál ukládá do vašeho prohlížeče jen údaje nutné pro fungování: přihlášení, rozpracované ocenění při přechodu na platbu a&nbsp;to, zda jste už viděli nabídku AI Poradce. Platební brána Stripe používá vlastní nezbytné cookies k&nbsp;zabezpečení platby. K&nbsp;tomu souhlas nepotřebujeme, proto na webu nemáme cookie lištu.</p>
 
       <h2 id="s9">9. Zabezpečení</h2>
       <p>Komunikace s&nbsp;webem i&nbsp;portálem je šifrovaná. Každé ocenění v&nbsp;portálu je navázané na konkrétní účet a&nbsp;vidí ho jen jeho majitel a&nbsp;pověřený poradce M&amp;Ai. Přístup k&nbsp;údajům mají jen členové týmu, kteří je potřebují k&nbsp;práci, a&nbsp;jsou vázáni mlčenlivostí.</p>
