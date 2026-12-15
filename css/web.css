@@ -297,3 +297,42 @@ footer .logo { margin-bottom: 14px; }
   .btn { width: 100%; justify-content: center; }
   .uvod-akce { flex-direction: column; }
 }
+
+/* ---------- právní dokumenty (obchodní podmínky, ochrana údajů) ---------- */
+.dok-hlava { background: var(--noc); color: #F4F0FF; padding: 150px 0 56px; position: relative; }
+.dok-hlava::before { content: ""; position: absolute; inset: 0 0 auto 0; height: 4px; background: var(--zlata); }
+.dok-hlava h1 { font-size: clamp(34px, 4.4vw, 52px); }
+.dok-hlava p { color: rgba(244,240,255,0.7); margin-top: 14px; font-size: 16px; }
+.dokument { padding: 64px 0 96px; }
+.dokument .wrap { display: grid; grid-template-columns: 240px 1fr; gap: 64px; align-items: start; }
+.dok-obsah { position: sticky; top: 100px; font-size: 14px; }
+.dok-obsah b { display: block; font-size: 11.5px; letter-spacing: .16em; text-transform: uppercase; color: var(--zlata-tm); margin-bottom: 12px; }
+.dok-obsah ol { list-style: none; display: grid; gap: 8px; }
+.dok-obsah a { text-decoration: none; color: var(--text-2); }
+.dok-obsah a:hover { color: var(--fialova); }
+.dok-text { max-width: 760px; }
+.dok-text h2 { font-size: 26px; margin: 44px 0 14px; padding-top: 22px; border-top: 1px solid var(--linka); }
+.dok-text h2:first-child { margin-top: 0; padding-top: 0; border-top: 0; }
+.dok-text p, .dok-text li { color: var(--text-2); font-size: 16px; }
+.dok-text p + p { margin-top: 12px; }
+.dok-text ol, .dok-text ul { margin: 12px 0 12px 22px; display: grid; gap: 8px; }
+.dok-text b { color: var(--inkoust); font-weight: 600; }
+.dok-text a { color: var(--fialova); }
+.dok-tab { width: 100%; border-collapse: collapse; margin: 16px 0; font-size: 15px; }
+.dok-tab th { text-align: left; font-size: 11.5px; letter-spacing: .12em; text-transform: uppercase; color: var(--text-3); font-weight: 600; padding: 0 12px 10px 0; border-bottom: 1px solid var(--inkoust); }
+.dok-tab td { padding: 12px 12px 12px 0; border-bottom: 1px solid var(--linka); vertical-align: top; color: var(--text-2); }
+.dok-tab td:first-child { color: var(--inkoust); font-weight: 500; }
+.dok-box { background: var(--bila); border: 1px solid var(--linka); border-left: 3px solid var(--zlata); padding: 22px 26px; margin: 18px 0; }
+.dok-box p { font-size: 15px; }
+.dok-ucinnost { margin-top: 48px; font-size: 14px; color: var(--text-3); }
+@media (max-width: 960px) {
+  .dokument .wrap { grid-template-columns: 1fr; gap: 32px; }
+  .dok-obsah { position: static; }
+  .dok-hlava { padding: 120px 0 44px; }
+}
+@media (max-width: 620px) {
+  .dok-tab, .dok-tab tbody, .dok-tab tr, .dok-tab td { display: block; width: 100%; }
+  .dok-tab thead { display: none; }
+  .dok-tab tr { border-bottom: 1px solid var(--linka); padding: 10px 0; }
+  .dok-tab td { border: 0; padding: 2px 0; }
+}
