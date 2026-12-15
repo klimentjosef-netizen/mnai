@@ -36,17 +36,17 @@ if (omezenyPohyb || !('IntersectionObserver' in window)) {
 const UROVNE = {
   online: {
     nazev: 'Online ocenění',
-    cena: 'Orientační hodnota zdarma, zpráva v PDF 6 990 Kč',
+    cena: 'Orientační hodnota zdarma, zpráva v PDF 6 990 Kč',
     odkaz: 'valuace/', tlacitko: 'Spustit online ocenění',
   },
   zakladni: {
     nazev: 'Základní ocenění',
-    cena: '10 000 Kč, do 5 pracovních dnů od podkladů',
+    cena: '10 000 Kč, do 5 pracovních dnů od podkladů a zaplacení',
     odkaz: '#kontakt', tlacitko: 'Objednat základní ocenění',
   },
   hloubkove: {
     nazev: 'Hloubkové ocenění',
-    cena: 'Od 39 900 Kč, zhruba 3 týdny',
+    cena: 'Od 39 900 Kč, zhruba 3 týdny',
     odkaz: '#kontakt', tlacitko: 'Domluvit hloubkové ocenění',
   },
 };
@@ -57,20 +57,20 @@ const PROC = {
   podil: 'U podílu záleží na společenské smlouvě, na tom, jestli jde o převod nebo vypořádání, a na velikosti podílu. ',
   investor: 'Investor bude chtít vidět, z čeho hodnota vychází a jak poroste. ',
   rodina: 'Při dědictví, rozvodu nebo předání nástupci je důležitá hodnota, na které se rodina shodne. ',
-  prehled: 'Pro přehled o hodnotě firmy a plánování stačí rychlé ocenění z účetní závěrky. ',
+  prehled: 'Pro přehled o hodnotě a plánování nemusí jít o nejpodrobnější rozbor, rozhoduje, komu výsledek ukážete. ',
 };
 
 function doporuc(ucel, pouziti) {
   if (pouziti === 'urad') return 'zakladni';
   if (pouziti === 'sebe') return ['podil', 'rodina', 'nakup'].includes(ucel) ? 'zakladni' : 'online';
   if (pouziti === 'jednani') return ['prodej', 'nakup', 'investor'].includes(ucel) ? 'hloubkove' : 'zakladni';
-  return 'hloubkove'; /* banka, investor, poradce */
+  return ucel === 'prehled' ? 'zakladni' : 'hloubkove'; /* banka, investor, poradce */
 }
 
 const DOVETEK = {
   online: 'Kalkulačka vybere metodu podle vaší účetní závěrky a výsledek můžete kdykoli rozšířit.',
-  zakladni: 'Vycházíme z veřejných závěrek a krátkého dotazníku. Dostanete rozpětí hodnoty, zprávu a podklad pro jednání.',
-  hloubkove: 'Projdeme interní čísla, probereme firmu s vedením a hodnotu ověříme třemi přístupy. Zprávu obhájíte i před poradcem protistrany.',
+  zakladni: 'Vycházíme ze závěrek a krátkého dotazníku. Dostanete rozpětí hodnoty, zprávu a podklad pro jednání.',
+  hloubkove: 'Projdeme interní čísla, probereme firmu s vedením a hlavní metodu ověříme dalšími přístupy. Zpráva má doložené předpoklady pro jednání s poradcem protistrany.',
 };
 
 const pruvodce = document.getElementById('pruvodce-volby');
@@ -92,16 +92,18 @@ if (pruvodce) {
   });
   function ukaz() {
     if (!stav.ucel || !stav.pouziti) return;
-    const u = UROVNE[doporuc(stav.ucel, stav.pouziti)];
     const klic = doporuc(stav.ucel, stav.pouziti);
+    const u = UROVNE[klic];
     vysl.querySelector('.v-prazdne').hidden = true;
     vysl.querySelector('.v-obsah').hidden = false;
     vysl.querySelector('h3').textContent = u.nazev;
     vysl.querySelector('.v-cena').textContent = u.cena;
-    vysl.querySelector('.v-proc').textContent = (PROC[stav.ucel] + DOVETEK[klic]).replace(/ ([aiouvszkAIOUVSZK]) /g, ' $1\u00a0');
+    vysl.querySelector('.v-proc').textContent = (PROC[stav.ucel] + DOVETEK[klic]).replace(/(^|\s)([aiouvszkAIOUVSZK]) /g, '$1$2\u00a0');
     vysl.querySelector('.v-znalec').classList.toggle('ano', stav.pouziti === 'urad');
     const a = vysl.querySelector('.btn');
-    a.href = u.odkaz; a.querySelector('span').textContent = u.tlacitko;
+    const urad = stav.pouziti === 'urad';
+    a.href = urad ? '#kontakt' : u.odkaz;
+    a.querySelector('span').textContent = urad ? 'Domluvit konzultaci' : u.tlacitko;
   }
   ukaz();
 }
