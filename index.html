@@ -3,226 +3,409 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>M&Ai | Váš partner při nákupu a prodeji firmy</title>
-<meta name="description" content="M&Ai, experti na fúze a akvizice. Ocenění, příprava na prodej, hledání kupce a vedení transakce až k podpisu.">
-<script>try{var t=localStorage.getItem('theme');document.documentElement.setAttribute('data-theme',t||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'))}catch(e){}</script>
+<title>M&amp;Ai | Ocenění firem a obchodních podílů</title>
+<meta name="description" content="Oceníme vaši firmu nebo obchodní podíl. Online z účetní závěrky, základní ocenění do pěti pracovních dnů, hloubkové ocenění pro prodej, nákup, investora i vypořádání společníků.">
+<meta name="theme-color" content="#17112F">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="https://unpkg.com/@phosphor-icons/web@2.1.1/src/regular/style.css">
+<link rel="stylesheet" href="https://unpkg.com/@phosphor-icons/web@2.1.1/src/light/style.css">
 <link rel="icon" href="logo/mnai-logo-icon.svg" type="image/svg+xml">
 <link rel="preload" as="image" href="img/zprava/shrnuti.webp">
-<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/web.css">
 </head>
 <body>
 
 <nav id="nav" aria-label="Hlavní navigace">
-  <a href="#" class="nav-logo"><svg class="logo-cube-3d" width="40" height="40" viewBox="0 0 50 50" aria-hidden="true"></svg><span class="logo-text">M&amp;Ai</span></a>
-  <ul class="nav-links">
-    <li><a href="#o-nas">O nás</a></li>
-    <li><a href="#sluzby">Služby</a></li>
-    <li><a href="valuace/">Ocenění</a></li>
-    <li><a href="#tym">Tým</a></li>
-    <li><a href="#blog">Blog</a></li>
-    <li><a href="#kontakt">Kontakt</a></li>
-    <li><a href="/portal?login">Přihlásit se</a></li>
-    <li><a href="valuace/" class="nav-cta">Ocenit firmu</a></li>
-  </ul>
-  <div class="nav-controls">
-    <button class="theme-toggle" id="themeToggle" aria-label="Přepnout světlý a tmavý režim" title="Světlý a tmavý režim">
-      <svg id="themeIcon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></svg>
-    </button>
-    <div class="lang-group">
-      <a href="en/" class="lang-toggle" title="English version">EN</a>
-      <a href="de/" class="lang-toggle" title="Deutsche Version">DE</a>
-    </div>
+  <div class="wrap">
+    <a href="#" class="logo" aria-label="M&amp;Ai, úvod">
+      <svg viewBox="0 0 60 66" aria-hidden="true"><g fill="none" stroke="#C8A13A" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"><path d="M23 9H37L52 19L30 30L8 19Z"/><path d="M8 19V46L30 58L52 46V19"/><path d="M30 30V58"/></g></svg>
+      <span><b>M&amp;Ai</b><small>Ocenění firem</small></span>
+    </a>
+    <ul class="menu">
+      <li><a href="#oceneni">Ocenění a ceny</a></li>
+      <li><a href="#situace">Pro koho</a></li>
+      <li class="skryt-stred"><a href="#postup">Jak pracujeme</a></li>
+      <li><a href="#tym">Tým</a></li>
+      <li class="skryt-stred"><a href="#kontakt">Kontakt</a></li>
+      <li><a href="/portal?login">Přihlásit se</a></li>
+      <li><a href="valuace/" class="btn btn-zlate">Ocenit firmu online</a></li>
+    </ul>
+    <button class="menu-tl" type="button" aria-label="Menu" aria-expanded="false"><i class="ph-light ph-list"></i></button>
   </div>
 </nav>
 
 <main>
 
-<section class="hero">
-  <div class="hero-content">
-    <h1 class="hero-title">Prodej a nákup firem s&nbsp;oporou v&nbsp;<em>číslech</em></h1>
-    <p class="hero-subtitle">Firmu oceníme, připravíme na prodej, najdeme protistranu a povedeme jednání až k podpisu.</p>
-    <div class="hero-actions">
-      <a href="#kontakt" class="btn-primary">Domluvit konzultaci</a>
-      <a href="valuace/" class="btn-secondary">Ocenit firmu</a>
+<!-- ================= ÚVOD ================= -->
+<header class="uvod">
+  <svg class="deko" viewBox="0 0 60 66" aria-hidden="true"><g fill="none" stroke="#C89EF5" stroke-width="0.25" stroke-linejoin="round"><path d="M23 9H37L52 19L30 30L8 19Z"/><path d="M8 19V46L30 58L52 46V19"/><path d="M30 30V58"/></g></svg>
+  <div class="wrap">
+    <div>
+      <span class="stitek">Ocenění firem a obchodních podílů</span>
+      <h1>Kolik má vaše firma hodnotu, a&nbsp;<em>proč</em></h1>
+      <p class="perex">Oceníme firmu nebo podíl pro prodej, nákup, vstup investora, vypořádání mezi společníky i&nbsp;předání v&nbsp;rodině. Od rychlého odhadu z&nbsp;účetní závěrky po hloubkové ocenění, které obhájíte před protistranou.</p>
+      <div class="uvod-akce">
+        <a href="#pruvodce" class="btn btn-zlate">Jaké ocenění potřebuji <i class="ph-light ph-arrow-down"></i></a>
+        <a href="valuace/" class="btn btn-obrys">Ocenit online z&nbsp;závěrky</a>
+      </div>
+      <p class="uvod-pozn">Pracujeme jen pro vás a&nbsp;s&nbsp;mlčenlivostí. Ceny jsou konečné, nejsme plátci DPH.</p>
+    </div>
+    <div class="uvod-obraz" aria-hidden="true">
+      <img class="titulka" src="img/zprava/titulka.webp" alt="" width="900" height="1273">
+      <img class="shrnuti" src="img/zprava/shrnuti.webp" alt="" width="900" height="713">
+      <div class="uvod-karta">
+        <div class="k-s">Ukázka výsledku</div>
+        <div class="k-h">34,5 až 44,7 <span>mil. Kč</span></div>
+        <div class="k-p">Hodnota jako rozpětí, metoda a&nbsp;postup krok za krokem</div>
+      </div>
     </div>
   </div>
-  <div class="hero-visual" aria-hidden="true">
-    <img class="vzadu" src="img/zprava/titulka.webp" alt="" width="900" height="1273">
-    <img class="vpredu" src="img/zprava/shrnuti.webp" alt="" width="900" height="713">
-  </div>
-</section>
+</header>
 
-<div class="duvera">
+<div class="fakta">
   <div class="wrap">
-    <p>Podíleli jsme se na transakcích pro</p>
-    <ul>
-      <li>GECO</li><li>Penta</li><li>Aricoma</li><li>Konsepti</li><li>Premier</li>
-      <li>Adria</li><li>Fortuna</li><li>Dr. Max</li><li>Aero</li><li>LineTech</li>
-      <li>SAB</li><li>Opatovická</li><li>FutureLife</li><li>ČEZ</li>
-    </ul>
+    <div class="f"><b>3 přístupy</b><span>výnosový, tržní a&nbsp;majetkový, výsledek ověřujeme křížem</span></div>
+    <div class="f"><b>5 dnů</b><span>základní ocenění, počítáno pracovní dny od podkladů</span></div>
+    <div class="f"><b>Banky a fondy</b><span>praxe z&nbsp;GE Money Bank, Monety, České spořitelny, PPF a&nbsp;VC</span></div>
+    <div class="f"><b>Jen pro vás</b><span>nepracujeme pro protistranu, podklady chrání mlčenlivost</span></div>
   </div>
 </div>
 
-<section class="sekce tonovana" id="o-nas">
-  <div class="wrap reveal">
-    <h2 class="section-title">Malý tým, který vede transakci od prvního čísla po podpis</h2>
-    <p class="perex">Propojujeme kupující a prodávající tak, aby obchod dával smysl oběma stranám. Stavíme na datech z účetnictví, znalosti trhu a osobním vedení celého procesu.</p>
-    <div class="onas-fakta">
-      <div><strong>Placeni z výsledku</strong><span>Při prodeji je naše odměna navázaná na uzavřenou transakci a dosaženou cenu.</span></div>
-      <div><strong>Ocenění, které obstojí</strong><span>Metodu volíme podle firmy a každé číslo má ve zprávě svůj zdroj.</span></div>
-      <div><strong>Praxe z bank a fondů</strong><span>Tým s historií v GE Money Bank, Monetě, České spořitelně, PPF a VC.</span></div>
+<!-- ================= ÚROVNĚ ================= -->
+<section id="oceneni">
+  <div class="wrap">
+    <div class="hlava-sekce reveal">
+      <span class="stitek">Ocenění a ceny</span>
+      <h2 class="nadpis">Tři úrovně ocenění, podle toho, k&nbsp;čemu <em>výsledek</em> potřebujete</h2>
+      <p class="perex">Platíte jednou za konkrétní ocenění. Když začnete menším a&nbsp;později potřebujete víc, nic nezadáváte znovu.</p>
+    </div>
+    <div class="urovne">
+      <article class="uroven reveal">
+        <span class="u-c">Rychlý odhad</span>
+        <h3>Online ocenění</h3>
+        <p class="u-p">Nahrajete účetní závěrku nebo zadáte čísla. Kalkulačka vybere metodu a&nbsp;připraví zprávu.</p>
+        <div class="cena"><b>6&nbsp;990</b><span class="kc">Kč</span></div>
+        <div class="u-termin">Výsledek hned. Orientační hodnota zdarma.</div>
+        <ul class="seznam">
+          <li>Hodnota s&nbsp;rozpětím a&nbsp;zvolená metoda</li>
+          <li>Oceňovací zpráva v&nbsp;PDF</li>
+          <li>Rizika s&nbsp;dopadem na cenu</li>
+          <li>Plán, jak hodnotu zvýšit</li>
+        </ul>
+        <a href="valuace/" class="btn btn-obrys-sv">Spustit online ocenění</a>
+      </article>
+      <article class="uroven hlavni reveal">
+        <span class="u-c">Nejčastější volba</span>
+        <h3>Základní ocenění</h3>
+        <p class="u-p">Oceníme firmu nebo podíl z&nbsp;veřejných závěrek a&nbsp;vašich odpovědí na krátký dotazník. Výsledek s&nbsp;vámi probereme.</p>
+        <div class="cena"><b>10&nbsp;000</b><span class="kc">Kč</span></div>
+        <div class="u-termin">Do 5 pracovních dnů od podkladů</div>
+        <ul class="seznam">
+          <li>Rozpětí hodnoty firmy i&nbsp;vašeho podílu</li>
+          <li>Oceňovací zpráva s&nbsp;metodikou a&nbsp;předpoklady</li>
+          <li>Důvěrný podklad pro jednání s&nbsp;protistranou</li>
+          <li>Rozbor společenské smlouvy u&nbsp;podílu</li>
+          <li>Telefonát k&nbsp;výsledku</li>
+        </ul>
+        <a href="#kontakt" class="btn btn-zlate">Objednat základní ocenění</a>
+      </article>
+      <article class="uroven reveal">
+        <span class="u-c">Do hloubky</span>
+        <h3>Hloubkové ocenění</h3>
+        <p class="u-p">Projdeme interní čísla, mluvíme s&nbsp;vedením a&nbsp;hodnotu stavíme na výhledu, ne jen na minulých letech.</p>
+        <div class="cena"><span class="od">od</span><b>39&nbsp;900</b><span class="kc">Kč</span></div>
+        <div class="u-termin">Zhruba 3 týdny od podkladů</div>
+        <ul class="seznam">
+          <li>Očištění zisku o&nbsp;jednorázové položky a&nbsp;odměny majitelů</li>
+          <li>Výnosové ocenění (DCF) s&nbsp;finančním plánem</li>
+          <li>Srovnání s&nbsp;násobky a&nbsp;transakcemi v&nbsp;oboru</li>
+          <li>Přecenění majetku a&nbsp;citlivostní analýza</li>
+          <li>Zpráva, kterou obhájíte před poradcem protistrany</li>
+        </ul>
+        <a href="#kontakt" class="btn btn-obrys-sv">Domluvit hloubkové ocenění</a>
+      </article>
+    </div>
+    <p class="pozn-ceny reveal">Když po základním ocenění objednáte hloubkové, 10&nbsp;000&nbsp;Kč vám odečteme. Ceny jsou konečné, nejsme plátci DPH. Termíny počítáme od zaplacení faktury.</p>
+  </div>
+</section>
+
+<!-- ================= SITUACE ================= -->
+<section id="situace" class="bila">
+  <div class="wrap">
+    <div class="hlava-sekce reveal">
+      <span class="stitek">Pro koho</span>
+      <h2 class="nadpis">Ocenění pro každou <em>situaci</em></h2>
+      <p class="perex">Hodnota firmy není jedno číslo. Jinak ji počítá prodávající, jinak kupující a&nbsp;jinak společník, který odchází. Proto začínáme otázkou, k&nbsp;čemu ocenění potřebujete.</p>
+    </div>
+    <div class="situace">
+      <article class="sit reveal">
+        <i class="ik ph-light ph-handshake"></i>
+        <h3>Prodej firmy</h3>
+        <p>Víte, za kolik prodávat a&nbsp;co cenu srazí dřív, než to najde kupující.</p>
+        <ul><li>Cena, kterou obhájíte</li><li>Co opravit před prodejem</li><li>Podklady pro prověrku kupujícího</li></ul>
+        <div class="dop">Obvykle <b>hloubkové ocenění</b></div>
+      </article>
+      <article class="sit reveal">
+        <i class="ik ph-light ph-magnifying-glass"></i>
+        <h3>Nákup firmy</h3>
+        <p>Prověříme čísla cílové firmy a&nbsp;řekneme, kolik za ni dát a&nbsp;kde jsou rizika.</p>
+        <ul><li>Finanční prověrka (due diligence)</li><li>Nabídková a&nbsp;maximální cena</li><li>Otázky pro prodávajícího</li></ul>
+        <div class="dop">Obvykle <b>hloubkové ocenění</b></div>
+      </article>
+      <article class="sit reveal">
+        <i class="ik ph-light ph-users-three"></i>
+        <h3>Podíl a&nbsp;společníci</h3>
+        <p>Převod podílu, odchod společníka, vypořádání nebo spor o&nbsp;cenu mezi společníky.</p>
+        <ul><li>Hodnota většinového i&nbsp;menšinového podílu</li><li>Co říká společenská smlouva</li><li>Převod, nebo vypořádání</li></ul>
+        <div class="dop">Obvykle <b>základní ocenění</b></div>
+      </article>
+      <article class="sit reveal">
+        <i class="ik ph-light ph-rocket-launch"></i>
+        <h3>Investor a&nbsp;startup</h3>
+        <p>Hodnota před vstupem investora, kolo financování nebo podíly pro klíčové lidi.</p>
+        <ul><li>Hodnota před investicí (pre-money)</li><li>Ocenění rostoucí firmy ve ztrátě</li><li>Zaměstnanecké podíly a&nbsp;opce</li></ul>
+        <div class="dop">Obvykle <b>hloubkové ocenění</b></div>
+      </article>
+      <article class="sit reveal">
+        <i class="ik ph-light ph-house-line"></i>
+        <h3>Rodina a&nbsp;nástupnictví</h3>
+        <p>Předání firmy dětem, dědictví nebo vypořádání majetku při rozvodu.</p>
+        <ul><li>Férová hodnota pro všechny strany</li><li>Podklad pro dohodu v&nbsp;rodině</li><li>Příprava podkladů pro znalce</li></ul>
+        <div class="dop">Obvykle <b>základní ocenění</b></div>
+      </article>
+      <article class="sit reveal">
+        <i class="ik ph-light ph-chart-line-up"></i>
+        <h3>Přehled a&nbsp;plánování</h3>
+        <p>Chcete vědět, kolik firma má hodnotu dnes a&nbsp;co ji za pár let zvedne.</p>
+        <ul><li>Hodnota z&nbsp;poslední závěrky</li><li>Co hodnotu táhne nahoru a&nbsp;dolů</li><li>Plán zvýšení hodnoty</li></ul>
+        <div class="dop">Obvykle <b>online ocenění</b></div>
+      </article>
     </div>
   </div>
 </section>
 
-<section class="sekce" id="sluzby">
-  <div class="wrap sluzby">
-    <div class="sluzby-zahlavi reveal">
-      <h2 class="section-title">Co pro vás <em>uděláme</em></h2>
-      <p class="perex">Od prvního ocenění přes hledání protistrany až k uzavření obchodu.</p>
+<!-- ================= PRŮVODCE ================= -->
+<section id="pruvodce" class="tma">
+  <div class="wrap">
+    <div class="hlava-sekce reveal">
+      <span class="stitek">Průvodce</span>
+      <h2 class="nadpis">Jaké ocenění <em>potřebuji?</em></h2>
+      <p class="perex">Dvě otázky a&nbsp;uvidíte, co vám doporučíme a&nbsp;kolik to bude stát.</p>
     </div>
-    <ul class="sluzby-seznam reveal">
-      <li>
-        <i class="ph ph-magnifying-glass" aria-hidden="true"></i>
-        <div><h3>Nákup</h3><p>Podle vaší investiční strategie hledáme vhodný cíl a vedeme první fázi jednání. Ukážeme příležitosti, které nejsou na trhu vidět.</p></div>
-      </li>
-      <li>
-        <i class="ph ph-handshake" aria-hidden="true"></i>
-        <div><h3>Prodej</h3><p>Hledáme kupce, který odpovídá představě prodávajícího. Řídíme celý proces od přípravy podkladů po uzavření transakce.</p></div>
-      </li>
-      <li>
-        <i class="ph ph-graph" aria-hidden="true"></i>
-        <div><h3>Propojení</h3><p>Informace předáme těm, kdo je dokážou vyhodnotit. Síť kontaktů otevírá dveře, které jsou jinak zavřené.</p></div>
-      </li>
-      <li>
-        <i class="ph ph-scales" aria-hidden="true"></i>
-        <div><h3>Ocenění</h3><p>Podklad pro rozhodnutí, zda prodat či koupit. Metodu volíme podle firmy: násobek zisku, majetek nebo tržby.</p></div>
-      </li>
-    </ul>
+    <div class="pruvodce">
+      <div id="pruvodce-volby" class="reveal">
+        <div class="otazka">
+          <h3>1. Proč firmu oceňujete?</h3>
+          <div class="volby" data-otazka="ucel">
+            <button type="button" data-v="prodej" aria-pressed="false">Prodávám</button>
+            <button type="button" data-v="nakup" aria-pressed="false">Kupuji</button>
+            <button type="button" data-v="podil" aria-pressed="true">Podíl, společníci</button>
+            <button type="button" data-v="investor" aria-pressed="false">Investor</button>
+            <button type="button" data-v="rodina" aria-pressed="false">Rodina, dědictví, rozvod</button>
+            <button type="button" data-v="prehled" aria-pressed="false">Chci jen přehled</button>
+          </div>
+        </div>
+        <div class="otazka">
+          <h3>2. K&nbsp;čemu výsledek použijete?</h3>
+          <div class="volby" data-otazka="pouziti">
+            <button type="button" data-v="sebe" aria-pressed="false">Jen pro sebe</button>
+            <button type="button" data-v="jednani" aria-pressed="true">Do jednání s&nbsp;protistranou</button>
+            <button type="button" data-v="banka" aria-pressed="false">Pro banku, investora nebo poradce</button>
+            <button type="button" data-v="urad" aria-pressed="false">Pro soud nebo úřad</button>
+          </div>
+        </div>
+      </div>
+      <div class="vysledek reveal" id="pruvodce-vysledek" aria-live="polite">
+        <p class="v-prazdne">Vyberte odpověď na obě otázky a&nbsp;tady se objeví doporučení.</p>
+        <div class="v-obsah" hidden>
+          <div class="v-s">Doporučujeme</div>
+          <h3></h3>
+          <div class="v-cena"></div>
+          <p class="v-proc"></p>
+          <div class="v-znalec"><b>Pro soud nebo úřad je potřeba znalecký posudek.</b> Ten nevystavujeme. Naše ocenění vám předem ukáže, kde se hodnota pohybuje, a&nbsp;podklady připravíme tak, aby je znalec mohl rovnou použít.</div>
+          <a href="#kontakt" class="btn btn-tmave"><span>Domluvit ocenění</span> <i class="ph-light ph-arrow-right"></i></a>
+        </div>
+      </div>
+    </div>
   </div>
 </section>
 
-<section class="sekce tonovana">
-  <div class="wrap ukazka">
-    <div class="ukazka-obraz reveal">
-      <img src="img/zprava/metodika.webp" alt="Ukázková stránka oceňovací zprávy M&Ai s postupem výpočtu" width="900" height="764" loading="lazy">
+<!-- ================= METODY ================= -->
+<section id="metody" class="bila">
+  <div class="wrap">
+    <div class="hlava-sekce reveal">
+      <span class="stitek">Metody</span>
+      <h2 class="nadpis">Metodu volíme podle firmy, <em>ne podle šablony</em></h2>
+      <p class="perex">Firmu s&nbsp;vlastní budovou neoceníme násobkem ztráty a&nbsp;rostoucí technologickou firmu ne podle majetku. Ve zprávě vždy vysvětlíme, proč jsme zvolili právě tento postup.</p>
+    </div>
+    <div class="metody">
+      <div class="metoda reveal">
+        <div class="m-c">01</div>
+        <h3>Výnosový přístup</h3>
+        <p>Hodnota z&nbsp;peněz, které firma vydělá. Diskontované peněžní toky (DCF) nebo kapitalizace očištěného zisku.</p>
+        <p class="m-kdy"><b>Kdy:</b> zisková firma se stabilním výhledem, prodej, vstup investora.</p>
+      </div>
+      <div class="metoda reveal">
+        <div class="m-c">02</div>
+        <h3>Tržní přístup</h3>
+        <p>Srovnání s&nbsp;tím, za kolik se prodávají podobné firmy. Násobky provozního zisku (EBITDA), tržeb a&nbsp;srovnatelné transakce.</p>
+        <p class="m-kdy"><b>Kdy:</b> obor s&nbsp;dostatkem obchodů, kontrola výnosového výsledku.</p>
+      </div>
+      <div class="metoda reveal">
+        <div class="m-c">03</div>
+        <h3>Majetkový přístup</h3>
+        <p>Čistý majetek s&nbsp;nemovitostmi a&nbsp;zásobami v&nbsp;tržní hodnotě. U&nbsp;firmy ve ztrátě i&nbsp;hodnota při řízeném nebo nuceném výprodeji.</p>
+        <p class="m-kdy"><b>Kdy:</b> hodnotu drží majetek, vypořádání podílu, ztrátová firma.</p>
+      </div>
+    </div>
+    <p class="metody-pozn reveal"><b>Výsledek je vždy rozpětí, ne jedno číslo.</b> Hlavní metodu ověřujeme aspoň jedním dalším přístupem a&nbsp;u&nbsp;každého řádku výpočtu uvádíme, odkud číslo pochází. U&nbsp;podílu zohledníme i&nbsp;to, jestli dává kontrolu nad firmou, a&nbsp;co k&nbsp;převodu říká společenská smlouva.</p>
+  </div>
+</section>
+
+<!-- ================= UKÁZKA ZPRÁVY ================= -->
+<section id="zprava">
+  <div class="wrap zprava">
+    <div class="zprava-obr reveal" aria-hidden="true">
+      <img class="z1" src="img/zprava/metodika.webp" alt="" width="900" height="764" loading="lazy">
+      <img class="z2" src="img/zprava/shrnuti.webp" alt="" width="900" height="713" loading="lazy">
     </div>
     <div class="reveal">
-      <h2 class="section-title">Ocenění firmy přímo z účetní závěrky</h2>
-      <p class="perex">Nahrajte účetní závěrku nebo zadejte čísla ručně. Kalkulačka vybere metodu a připraví oceňovací zprávu v PDF.</p>
-      <ul class="ukazka-body">
-        <li><i class="ph ph-file-text" aria-hidden="true"></i><span><strong>Zpráva v sazbě M&amp;Ai</strong> s hodnotou, rozpětím a postupem krok za krokem.</span></li>
-        <li><i class="ph ph-buildings" aria-hidden="true"></i><span><strong>Metoda podle firmy.</strong> Firma s vlastní budovou se ocení majetkem, ne násobkem ztráty.</span></li>
-        <li><i class="ph ph-chats-circle" aria-hidden="true"></i><span><strong>Otázky k výsledku</strong> zodpoví asistent nebo poradce M&amp;Ai.</span></li>
-      </ul>
-      <a href="valuace/" class="btn-primary">Ocenit firmu</a>
+      <span class="stitek">Co dostanete</span>
+      <h2 class="nadpis">Zpráva, kterou lze položit <em>na stůl</em></h2>
+      <p class="perex">Stejná sazba u&nbsp;online, základního i&nbsp;hloubkového ocenění. Liší se hloubkou rozboru a&nbsp;tím, z&nbsp;jakých podkladů vychází.</p>
+      <ol class="kapitoly">
+        <li><div><b>Kolik firma stojí a&nbsp;proč</b><span>Hodnota s&nbsp;rozpětím a&nbsp;klíčové ukazatele</span></div></li>
+        <li><div><b>Jak jsme se k&nbsp;číslu dostali</b><span>Zvolená metoda a&nbsp;výpočet krok za krokem</span></div></li>
+        <li><div><b>Co srazí cenu</b><span>Rizika seřazená podle dopadu na hodnotu</span></div></li>
+        <li><div><b>Co doporučujeme udělat</b><span>Kroky podle toho, kolik vynesou</span></div></li>
+        <li><div><b>Předpoklady a&nbsp;omezení</b><span>Z&nbsp;čeho jsme vycházeli a&nbsp;co by výsledek zpřesnilo</span></div></li>
+      </ol>
     </div>
   </div>
 </section>
 
-<section class="sekce" id="tym">
-  <div class="team-inner wrap">
-    <h2 class="section-title reveal">Lidé za M&amp;Ai</h2>
-    <div class="team-grid reveal">
-      <div class="team-card">
-        <img src="img/team/david-pavlica.png" alt="David Pavlica" class="team-img" loading="lazy" onerror="this.style.display='none'">
-        <h3 class="team-name">David Pavlica</h3>
-        <p class="team-bio">Od retailových financí přes korporátní až k restrukturalizacím. Projekty s dealy v souhrnné hodnotě několika miliard Kč.</p>
-      </div>
-      <div class="team-card">
-        <img src="img/team/michal-rodek.png" alt="Michal Rodek" class="team-img" loading="lazy" onerror="this.style.display='none'">
-        <h3 class="team-name">Michal Rodek</h3>
-        <p class="team-bio">Zkušenosti z GE Money Bank, Monety a České spořitelny. V M&amp;Ai odpovídá za spolupráci s investičními fondy a partnery.</p>
-      </div>
-      <div class="team-card">
-        <img src="img/team/josef-kliment.png" alt="Josef Kliment" class="team-img" loading="lazy" onerror="this.style.display='none'">
-        <h3 class="team-name">Josef Kliment</h3>
-        <p class="team-bio">Specialista na finanční účetnictví a přípravu firem na prodej. Ocenění, podklady pro due diligence a exit strategie.</p>
-      </div>
-      <div class="team-card">
-        <img src="img/team/frantisek-tregler.jpg" alt="František Tregler" class="team-img" loading="lazy" onerror="this.style.display='none'">
-        <h3 class="team-name">František Tregler</h3>
-        <p class="team-bio">Zkušenosti ze spolupráce s PPF. Zachraňoval a rozvíjel firmy z různých oborů, dnes k tomu využívá moderní technologie.</p>
-      </div>
-      <div class="team-card">
-        <img src="img/team/vaclav-gregor.jpeg" alt="Václav Gregor" class="team-img" loading="lazy" onerror="this.style.display='none'">
-        <h3 class="team-name">Václav Gregor</h3>
-        <p class="team-bio">VC investor a mentor pro fundraising. Po prodeji podílu v softwarové firmě řídil akvizice startupů do fondové struktury.</p>
-      </div>
+<!-- ================= POSTUP ================= -->
+<section id="postup" class="tma">
+  <div class="wrap">
+    <div class="hlava-sekce reveal">
+      <span class="stitek">Jak pracujeme</span>
+      <h2 class="nadpis">Od první zprávy k&nbsp;hotovému ocenění</h2>
+    </div>
+    <div class="postup">
+      <div class="krok reveal"><h3>Napíšete nám</h3><p>Popíšete situaci a&nbsp;my navrhneme úroveň ocenění, cenu a&nbsp;termín. Na přání podepíšeme mlčenlivost.</p></div>
+      <div class="krok reveal"><h3>Podklady</h3><p>Závěrky dohledáme sami ve sbírce listin. Od vás potřebujeme krátký dotazník a&nbsp;u&nbsp;hloubkového ocenění interní čísla.</p></div>
+      <div class="krok reveal"><h3>Rozbor a&nbsp;výpočet</h3><p>Očistíme zisk, zvolíme metody, ověříme je křížem a&nbsp;sepíšeme rizika i&nbsp;příležitosti.</p></div>
+      <div class="krok reveal"><h3>Zpráva a&nbsp;rozhovor</h3><p>Dostanete zprávu v&nbsp;PDF a&nbsp;výsledek s&nbsp;vámi projdeme, včetně toho, jak s&nbsp;ním naložit v&nbsp;jednání.</p></div>
     </div>
   </div>
 </section>
 
-<section class="sekce tonovana" id="blog">
-  <div class="blog-inner wrap">
-    <h2 class="section-title reveal">Z blogu</h2>
-    <div class="blog-mrizka reveal">
-      <a href="blog/jak-ocenit-firmu.html" class="blog-preview-card hlavni">
-        <span class="blog-preview-tag">Ocenění</span>
-        <h3 class="blog-preview-title">Jak správně ocenit firmu před prodejem</h3>
-        <p class="blog-preview-excerpt">Přehled hlavních metod oceňování, od DCF přes tržní srovnání po majetkový přístup, a co ovlivňuje výslednou cenu.</p>
-        <span class="blog-preview-meta">10. března 2026, 6 min čtení</span>
-      </a>
-      <div class="vedlejsi">
-        <a href="blog/priprava-firmy-na-prodej.html" class="blog-preview-card">
-          <span class="blog-preview-tag">Prodej firmy</span>
-          <h3 class="blog-preview-title">5 kroků k úspěšné přípravě firmy na prodej</h3>
-          <span class="blog-preview-meta">28. února 2026, 5 min čtení</span>
-        </a>
-        <a href="blog/ai-v-mergery-a-akvizice.html" class="blog-preview-card">
-          <span class="blog-preview-tag">Technologie</span>
-          <h3 class="blog-preview-title">Jak AI mění svět fúzí a akvizic</h3>
-          <span class="blog-preview-meta">5. března 2026, 7 min čtení</span>
-        </a>
-      </div>
+<!-- ================= ZNALEC ================= -->
+<section id="znalec">
+  <div class="wrap">
+    <div class="hlava-sekce reveal">
+      <span class="stitek">Ocenění, nebo znalecký posudek</span>
+      <h2 class="nadpis">Řekneme vám předem, <em>co</em> opravdu potřebujete</h2>
+      <p class="perex">Naše ocenění není znalecký posudek. Pro většinu rozhodnutí ho ani nepotřebujete, a&nbsp;kde ho zákon vyžaduje, upozorníme vás na to dřív, než cokoli zaplatíte.</p>
     </div>
-    <a href="blog/" class="blog-all-link">Všechny články</a>
-  </div>
-</section>
-
-<section class="sekce" id="faq">
-  <div class="faq-inner wrap">
-    <div class="section-label reveal">Časté otázky</div>
-    <h2 class="section-title reveal">Co potřebujete vědět</h2>
-    <div class="reveal" style="margin-top:32px">
-      <div class="faq-item">
-        <button class="faq-q" type="button">Kolik to bude stát?<span class="faq-icon" aria-hidden="true">+</span></button>
-        <div class="faq-a">Při prodeji jsme placeni až z doručeného výsledku. Naše odměna je přímo závislá na úspěšnosti transakce a výši dosažené ceny.</div>
+    <div class="znalec">
+      <div class="znalec-sl reveal">
+        <h3><i class="ph-light ph-check-circle"></i>Stačí naše ocenění</h3>
+        <ul>
+          <li><b>Prodej a&nbsp;nákup firmy</b> mezi soukromými stranami</li>
+          <li><b>Vyjednávání se společníkem</b> o&nbsp;převodu podílu</li>
+          <li><b>Vstup investora</b> a&nbsp;kolo financování</li>
+          <li><b>Dohoda v&nbsp;rodině</b> o&nbsp;předání firmy</li>
+          <li><b>Rozhodnutí majitele</b>, plánování a&nbsp;banka</li>
+        </ul>
       </div>
-      <div class="faq-item">
-        <button class="faq-q" type="button">Jak se zjišťuje hodnota firmy?<span class="faq-icon" aria-hidden="true">+</span></button>
-        <div class="faq-a">Metoda se volí podle firmy. Ziskovou firmu oceňujeme násobkem provozního zisku, firmu, jejíž hodnotu drží majetek, čistým majetkem s nemovitostmi v tržní hodnotě. Výsledek ověřujeme druhým přístupem a zohledňujeme rizika a potenciál růstu.</div>
-      </div>
-      <div class="faq-item">
-        <button class="faq-q" type="button">Jak obvykle probíhá prodej?<span class="faq-icon" aria-hidden="true">+</span></button>
-        <div class="faq-a">Prodej zahrnuje přípravu firmy, vyhledání kupců, vyjednávání, due diligence a uzavření transakce. Podle složitosti trvá několik měsíců až rok.</div>
-      </div>
-      <div class="faq-item">
-        <button class="faq-q" type="button">Jak mi pomůže poradenství při prodeji?<span class="faq-icon" aria-hidden="true">+</span></button>
-        <div class="faq-a">Pomůžeme připravit firmu na prodej, najít vhodné kupce, vyjednat podmínky a řídit celý proces. Ušetříte čas a snížíte riziko, že cena při jednání spadne kvůli nepřipraveným podkladům.</div>
-      </div>
-      <div class="faq-item">
-        <button class="faq-q" type="button">Jak financovat nákup firmy?<span class="faq-icon" aria-hidden="true">+</span></button>
-        <div class="faq-a">Financování může kombinovat vlastní zdroje, bankovní úvěry, investice fondů nebo financování prodávajícím. Pomůžeme najít vhodnou strukturu a představíme vás zdrojům kapitálu.</div>
+      <div class="znalec-sl reveal">
+        <h3><i class="ph-light ph-scales"></i>Je potřeba znalec</h3>
+        <ul>
+          <li><b>Soudní spor</b> o&nbsp;hodnotu nebo vypořádací podíl</li>
+          <li><b>Nepeněžitý vklad</b> do obchodní korporace</li>
+          <li><b>Přeměny společností</b>, kde to zákon vyžaduje</li>
+          <li><b>Vypořádací podíl</b>, pokud ho tak určuje společenská smlouva</li>
+          <li>V&nbsp;těchto případech připravíme <b>podklady pro znalce</b> a&nbsp;vlastní ocenění jako kontrolu</li>
+        </ul>
       </div>
     </div>
   </div>
 </section>
 
-<section class="contact-section" id="kontakt">
-  <div class="contact-inner reveal">
-    <div class="section-label">Kontakt</div>
-    <h2 class="contact-big">Každá transakce začíná <em>rozhovorem</em></h2>
-    <p style="font-size:18px; color:var(--text-dim); line-height:1.65; margin-bottom:36px;">Napište nám, v jaké situaci jste, a ozveme se s návrhem dalšího postupu.</p>
-    <a href="mailto:info@mnai.cz" class="btn-primary">Domluvit konzultaci</a>
-    <div class="contact-info">
-      <div class="contact-item"><a href="tel:+420608052501">+420 608 052 501</a></div>
-      <div class="contact-item"><a href="mailto:info@mnai.cz">info@mnai.cz</a></div>
-      <div class="contact-item"><a href="https://maps.google.com/?q=Varenská+2723/51,+Ostrava">Varenská 2723/51, Ostrava</a></div>
+<!-- ================= PRODEJ A NÁKUP ================= -->
+<section id="obchod" class="tma">
+  <div class="wrap">
+    <div class="obchod">
+      <div class="reveal">
+        <span class="stitek">Když z&nbsp;ocenění vznikne obchod</span>
+        <h2 class="nadpis">Provedeme vás i&nbsp;<em>prodejem</em> nebo nákupem</h2>
+        <p class="perex">Jsme M&amp;Ai, Mergers &amp; acquisitions. Když se po ocenění rozhodnete prodávat nebo kupovat, najdeme protistranu a&nbsp;povedeme jednání až k&nbsp;podpisu. Při prodeji je naše odměna navázaná na uzavřenou transakci a&nbsp;dosaženou cenu.</p>
+      </div>
+      <div class="obchod-karty reveal">
+        <div><i class="ph-light ph-handshake"></i><h3>Prodej</h3><p>Kupce, který odpovídá vaší představě, a&nbsp;celý proces od podkladů po podpis.</p></div>
+        <div><i class="ph-light ph-crosshair"></i><h3>Nákup</h3><p>Cíle podle vaší strategie, včetně těch, které nejsou na trhu vidět.</p></div>
+        <div><i class="ph-light ph-graph"></i><h3>Propojení</h3><p>Síť kontaktů na fondy, banky a&nbsp;investory, kteří informaci umí vyhodnotit.</p></div>
+        <div><i class="ph-light ph-files"></i><h3>Příprava na prověrku</h3><p>Podklady pro due diligence, aby cena v&nbsp;jednání nespadla kvůli chybějícím číslům.</p></div>
+      </div>
+    </div>
+    <div class="reference reveal">
+      <p>Podíleli jsme se na transakcích pro</p>
+      <ul><li>GECO</li><li>Penta</li><li>Aricoma</li><li>Konsepti</li><li>Premier</li><li>Adria</li><li>Fortuna</li><li>Dr. Max</li><li>Aero</li><li>LineTech</li><li>SAB</li><li>Opatovická</li><li>FutureLife</li><li>ČEZ</li></ul>
+    </div>
+  </div>
+</section>
+
+<!-- ================= TÝM ================= -->
+<section id="tym" class="bila">
+  <div class="wrap">
+    <div class="hlava-sekce reveal">
+      <span class="stitek">Tým</span>
+      <h2 class="nadpis">Lidé za M&amp;Ai</h2>
+      <p class="perex">Na oceněních pracujeme sami, bez externistů a&nbsp;bez přeprodávání práce dál.</p>
+    </div>
+    <div class="tym">
+      <div class="clen reveal"><img src="img/team/david-pavlica.webp" alt="David Pavlica" width="480" height="600" loading="lazy"><h3>David Pavlica</h3><div class="role">Jednatel</div><p>Od retailových financí přes korporátní až k&nbsp;restrukturalizacím. Projekty s&nbsp;dealy v&nbsp;souhrnné hodnotě několika miliard Kč.</p></div>
+      <div class="clen reveal"><img src="img/team/josef-kliment.webp" alt="Josef Kliment" width="480" height="600" loading="lazy"><h3>Josef Kliment</h3><div class="role">Jednatel</div><p>Specialista na finanční účetnictví a&nbsp;přípravu firem na prodej. Ocenění, podklady pro due diligence a&nbsp;exit strategie.</p></div>
+      <div class="clen reveal"><img src="img/team/michal-rodek.webp" alt="Michal Rodek" width="480" height="600" loading="lazy"><h3>Michal Rodek</h3><div class="role">Fondy a&nbsp;partneři</div><p>Zkušenosti z&nbsp;GE Money Bank, Monety a&nbsp;České spořitelny. V&nbsp;M&amp;Ai odpovídá za spolupráci s&nbsp;investičními fondy a&nbsp;partnery.</p></div>
+      <div class="clen reveal"><img src="img/team/frantisek-tregler.webp" alt="František Tregler" width="480" height="600" loading="lazy"><h3>František Tregler</h3><div class="role">Restrukturalizace</div><p>Zkušenosti ze spolupráce s&nbsp;PPF. Zachraňoval a&nbsp;rozvíjel firmy z&nbsp;různých oborů, dnes k&nbsp;tomu využívá moderní technologie.</p></div>
+      <div class="clen reveal"><img src="img/team/vaclav-gregor.webp" alt="Václav Gregor" width="480" height="600" loading="lazy"><h3>Václav Gregor</h3><div class="role">Investoři a&nbsp;startupy</div><p>VC investor a&nbsp;mentor pro fundraising. Po prodeji podílu v&nbsp;softwarové firmě řídil akvizice startupů do fondové struktury.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FAQ ================= -->
+<section id="faq">
+  <div class="wrap">
+    <div class="hlava-sekce stred reveal">
+      <span class="stitek">Časté otázky</span>
+      <h2 class="nadpis">Co se nás lidé ptají nejčastěji</h2>
+    </div>
+    <div class="faq reveal">
+      <details><summary>Kolik ocenění stojí a&nbsp;jak se platí?</summary><p>Online ocenění se zprávou stojí 6&nbsp;990&nbsp;Kč, základní ocenění 10&nbsp;000&nbsp;Kč a&nbsp;hloubkové od 39&nbsp;900&nbsp;Kč podle velikosti firmy a&nbsp;množství podkladů. Ceny jsou konečné, nejsme plátci DPH. U&nbsp;základního a&nbsp;hloubkového ocenění pošleme fakturu se splatností 14 dní a&nbsp;začínáme po zaplacení.</p></details>
+      <details><summary>Jak dlouho to trvá?</summary><p>Online ocenění máte hned. Základní ocenění do 5 pracovních dnů a&nbsp;hloubkové zhruba do 3 týdnů. Lhůta běží od chvíle, kdy máme podklady a&nbsp;zaplacenou fakturu.</p></details>
+      <details><summary>Jaké podklady od vás potřebujeme?</summary><p>Účetní závěrky si dohledáme sami ve sbírce listin. U&nbsp;základního ocenění vyplníte krátký dotazník, například kolik si společníci vyplácejí nebo co byly jednorázové položky. U&nbsp;hloubkového ocenění chceme i&nbsp;aktuální výsledovku, rozpis zásob a&nbsp;pohledávek a&nbsp;výhled na další roky.</p></details>
+      <details><summary>Oceníte i&nbsp;firmu ve ztrátě?</summary><p>Ano. Když hodnotu drží majetek, oceníme čistý majetek s&nbsp;nemovitostmi a&nbsp;zásobami v&nbsp;tržní hodnotě. Rostoucí firmu ve ztrátě oceníme podle tržeb a&nbsp;výhledu. U&nbsp;firmy bez růstu ukážeme i&nbsp;hodnotu při řízeném výprodeji.</p></details>
+      <details><summary>Jak oceňujete menšinový podíl?</summary><p>Podíl nemá vždy hodnotu, jakou mu přisoudí prostý poměr. Zohledníme, jestli dává kontrolu nad firmou, co říká společenská smlouva o&nbsp;převodu a&nbsp;vypořádání, a&nbsp;jestli jde o&nbsp;prodej druhému společníkovi, nebo třetí osobě.</p></details>
+      <details><summary>Je to znalecký posudek?</summary><p>Ne. Je to ocenění pro rozhodování a&nbsp;jednání. Pro soud, nepeněžitý vklad nebo některé přeměny společností je potřeba znalecký posudek. Na to vás upozorníme předem a&nbsp;podklady připravíme tak, aby je znalec mohl použít.</p></details>
+      <details><summary>Kdo uvidí naše čísla?</summary><p>Jen náš tým. Pracujeme výhradně pro vás, ne pro protistranu, a&nbsp;na přání podepíšeme prohlášení o&nbsp;mlčenlivosti. Online kalkulačka je přístupná jen po registraci a&nbsp;každé ocenění vidí jen jeho majitel a&nbsp;poradce M&amp;Ai.</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- ================= KONTAKT ================= -->
+<section id="kontakt" class="tma">
+  <div class="wrap kontakt">
+    <div class="reveal">
+      <span class="stitek">Kontakt</span>
+      <h2>Každé ocenění začíná <em>rozhovorem</em></h2>
+      <p class="perex">Napište nám, co oceňujete a&nbsp;proč. Do dvou pracovních dnů se ozveme s&nbsp;návrhem úrovně ocenění, ceny a&nbsp;termínu.</p>
+    </div>
+    <div class="kanaly reveal">
+      <a href="mailto:info@mnai.cz?subject=Ocen%C4%9Bn%C3%AD%20firmy"><i class="ph-light ph-envelope-simple"></i><span><small>E-mail</small><b>info@mnai.cz</b></span></a>
+      <a href="tel:+420608052501"><i class="ph-light ph-phone"></i><span><small>Telefon</small><b>+420 608 052 501</b></span></a>
+      <div><i class="ph-light ph-map-pin"></i><span><small>Kancelář</small><b>Varenská 2723/51, Ostrava</b></span></div>
     </div>
   </div>
 </section>
@@ -230,17 +413,35 @@
 </main>
 
 <footer>
-  <div class="footer-logo"><img src="logo/mnai-logo-horizontal.svg" alt="M&Ai" height="28"></div>
-  <nav class="footer-links" aria-label="Patička">
-    <a href="#o-nas">O nás</a>
-    <a href="#sluzby">Služby</a>
-    <a href="valuace/">Ocenění</a>
-    <a href="#tym">Tým</a>
-    <a href="#kontakt">Kontakt</a>
-  </nav>
-  <p class="footer-copy">&copy; 2026 M&Ai, Varenská 2723/51, Ostrava</p>
+  <div class="wrap">
+    <div>
+      <a href="#" class="logo">
+        <svg viewBox="0 0 60 66" aria-hidden="true"><g fill="none" stroke="#C8A13A" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"><path d="M23 9H37L52 19L30 30L8 19Z"/><path d="M8 19V46L30 58L52 46V19"/><path d="M30 30V58"/></g></svg>
+        <span><b>M&amp;Ai</b><small>Ocenění firem</small></span>
+      </a>
+      <p>Mergers &amp; acquisitions s.r.o., IČO 29778212<br>Školská 660/3, 110&nbsp;00 Praha 1<br>Zapsaná u&nbsp;Městského soudu v&nbsp;Praze, oddíl C, vložka 452300</p>
+    </div>
+    <div>
+      <h4>Ocenění</h4>
+      <ul>
+        <li><a href="valuace/">Online ocenění</a></li>
+        <li><a href="#oceneni">Základní ocenění</a></li>
+        <li><a href="#oceneni">Hloubkové ocenění</a></li>
+        <li><a href="#pruvodce">Jaké ocenění potřebuji</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>M&amp;Ai</h4>
+      <ul>
+        <li><a href="#tym">Tým</a></li>
+        <li><a href="blog/">Blog</a></li>
+        <li><a href="/portal?login">Přihlásit se</a></li>
+        <li><a href="en/">English</a> · <a href="de/">Deutsch</a></li>
+      </ul>
+    </div>
+  </div>
 </footer>
 
-<script src="js/main.js"></script>
+<script src="js/web.js"></script>
 </body>
 </html>
